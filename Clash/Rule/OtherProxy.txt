@@ -4,3 +4,5 @@ DOMAIN-SUFFIX,googleapis.cn
 DOMAIN-SUFFIX,petalsearch.com
 DOMAIN-SUFFIX,hoyoverse.com
 DOMAIN-KEYWORD,hoyoverse
+DOMAIN-SUFFIX,dlpanda.com
+DOMAIN-KEYWORD,dlpanda
